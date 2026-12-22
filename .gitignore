@@ -1,0 +1,17 @@
+*.aux
+*.log
+*.out
+*.toc
+*.xdv
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex.gz(busy)
+*.bbl
+*.blg
+*.nav
+*.snm
+/main.pdf
+/build/
+.DS_Store
+Thumbs.db
